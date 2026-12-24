@@ -1,7 +1,7 @@
 {
   "owner": "shakthihs07-shs",
   "responsible": "Service owner",
-  "repositories": ["ai-ids-iso27001", "entra-jml-automation", "intune-compliance-baseline", "mcp-permission-auditor", "read-only-agent", "live-compliance"],
+  "repositories": ["ai-ids-iso27001", "entra-jml-automation", "intune-compliance-baseline", "mcp-permission-auditor", "read-only-agent", "live-compliance", "agent-tool-gateway"],
   "out_of_scope": {
     "ids-demo": "Published output only; its code is in ai-ids-iso27001",
     "shakthihs07-shs": "Profile text and pictures, no code",
