@@ -1,0 +1,17 @@
+{
+  "owner": "shakthihs07-shs",
+  "responsible": "Service owner",
+  "repositories": ["ai-ids-iso27001", "entra-jml-automation", "intune-compliance-baseline", "mcp-permission-auditor", "read-only-agent", "live-compliance"],
+  "out_of_scope": {
+    "ids-demo": "Published output only; its code is in ai-ids-iso27001",
+    "shakthihs07-shs": "Profile text and pictures, no code",
+    "shakthihs07-shs.github.io": "One static page without scripts"
+  },
+  "server": {
+    "name": "Honeypot server",
+    "address": "152.70.6.78",
+    "hostname": "152-70-6-78.sslip.io",
+    "admin_port": 22022,
+    "must_be_closed": [111, 2375, 3000, 5432, 8000, 9000]
+  }
+}

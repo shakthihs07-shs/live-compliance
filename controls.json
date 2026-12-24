@@ -1,0 +1,12 @@
+[
+  {"id": "INV-01", "iso": "A.5.9", "source": "github", "severity": "medium", "title": "Every public repository is in the inventory", "fix": "Add the repository to scope.json, in scope or out of scope with a reason."},
+  {"id": "CHG-01", "iso": "A.8.32", "source": "repository", "severity": "high", "title": "Changes to main need a pull request and a passing check", "fix": "Add a branch ruleset for main that requires a pull request and the test check."},
+  {"id": "TST-01", "iso": "A.8.29", "source": "repository", "severity": "high", "title": "The latest tests on main passed", "fix": "Repair the failing test run on main."},
+  {"id": "VUL-01", "iso": "A.8.8", "source": "repository", "severity": "medium", "title": "Dependency updates are automated", "fix": "Add .github/dependabot.yml."},
+  {"id": "REP-01", "iso": "A.6.8", "source": "repository", "severity": "low", "title": "There is a way to report a vulnerability", "fix": "Add SECURITY.md with a private reporting route."},
+  {"id": "NET-01", "iso": "A.8.20", "source": "server", "severity": "high", "title": "Internal ports are closed to the internet", "fix": "Close the port in the host firewall."},
+  {"id": "ACC-01", "iso": "A.8.5", "source": "server", "severity": "high", "title": "Admin login accepts keys only", "fix": "Disable password login in the SSH server settings."},
+  {"id": "CRY-01", "iso": "A.8.24", "source": "server", "severity": "high", "title": "Certificate is valid and old TLS is refused", "fix": "Renew the certificate or disable TLS 1.0 and 1.1."},
+  {"id": "MON-01", "iso": "A.8.16", "source": "server", "severity": "medium", "title": "Logging and detection are running", "fix": "Restart the honeypot or the detection engine and find out why it stopped."},
+  {"id": "PRV-01", "iso": "A.8.11", "source": "server", "severity": "high", "title": "Published attack data is masked and expires", "fix": "Stop publishing and correct the masking or the 30-day retention."}
+]
