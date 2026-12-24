@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/shakthihs07-shs/live-compliance/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/shakthihs07-shs/live-compliance/actions/workflows/ci.yml)
 
-Ten ISO/IEC 27001:2022 controls, tested every day against systems I really run: an internet-facing honeypot server and six code repositories, including this one. A failed control opens a finding with an owner and a deadline. The finding closes only when a later check passes.
+Ten ISO/IEC 27001:2022 controls, tested every day against systems I really run: an internet-facing honeypot server and seven code repositories, including this one. A failed control opens a finding with an owner and a deadline. The finding closes only when a later check passes.
 
 **[Open the dashboard](https://shakthihs07-shs.github.io/live-compliance/)**
 
