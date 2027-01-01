@@ -1,0 +1,258 @@
+{
+ "collected_at": "2027-01-01T13:45:56+00:00",
+ "public_repositories": {
+  "value": [
+   "agent-tool-gateway",
+   "ai-ids-iso27001",
+   "ai-intruder-trap",
+   "ai-security-projects",
+   "company-defence-lab",
+   "dependency-map",
+   "entra-jml-automation",
+   "ids-demo",
+   "intune-compliance-baseline",
+   "live-compliance",
+   "mcp-permission-auditor",
+   "payment-approval-guard",
+   "phishing-early-warning",
+   "read-only-agent",
+   "shakthihs07-shs",
+   "shakthihs07-shs.github.io"
+  ]
+ },
+ "repositories": {
+  "agent-tool-gateway": {
+   "files": {
+    "value": [
+     ".github/dependabot.yml",
+     "SECURITY.md"
+    ]
+   },
+   "rules": {
+    "value": {
+     "required_checks": [
+      "test (ubuntu-latest)",
+      "test (windows-latest)"
+     ],
+     "types": [
+      "deletion",
+      "non_fast_forward",
+      "pull_request",
+      "required_status_checks"
+     ]
+    }
+   },
+   "tests": {
+    "value": {
+     "conclusion": "success",
+     "created_at": "2026-12-30T10:31:44Z",
+     "head_sha": "e1e5b77c9b322ba6eea657d8ddb8fa8525826258"
+    }
+   }
+  },
+  "ai-ids-iso27001": {
+   "files": {
+    "value": [
+     ".github/dependabot.yml",
+     "SECURITY.md"
+    ]
+   },
+   "rules": {
+    "value": {
+     "required_checks": [
+      "test"
+     ],
+     "types": [
+      "deletion",
+      "non_fast_forward",
+      "pull_request",
+      "required_status_checks"
+     ]
+    }
+   },
+   "tests": {
+    "value": {
+     "conclusion": "success",
+     "created_at": "2026-12-30T10:32:53Z",
+     "head_sha": "3c49011700e44b6690d84b3ce42bd368be96879f"
+    }
+   }
+  },
+  "entra-jml-automation": {
+   "files": {
+    "value": [
+     ".github/dependabot.yml",
+     "SECURITY.md"
+    ]
+   },
+   "rules": {
+    "value": {
+     "required_checks": [
+      "test"
+     ],
+     "types": [
+      "deletion",
+      "non_fast_forward",
+      "pull_request",
+      "required_status_checks"
+     ]
+    }
+   },
+   "tests": {
+    "value": {
+     "conclusion": "success",
+     "created_at": "2026-12-24T11:16:02Z",
+     "head_sha": "26db2f4c39f604f93837550ffc17e4cf3ec9f71d"
+    }
+   }
+  },
+  "intune-compliance-baseline": {
+   "files": {
+    "value": [
+     ".github/dependabot.yml",
+     "SECURITY.md"
+    ]
+   },
+   "rules": {
+    "value": {
+     "required_checks": [
+      "macos",
+      "windows"
+     ],
+     "types": [
+      "deletion",
+      "non_fast_forward",
+      "pull_request",
+      "required_status_checks"
+     ]
+    }
+   },
+   "tests": {
+    "value": {
+     "conclusion": "success",
+     "created_at": "2026-12-24T11:16:05Z",
+     "head_sha": "1bacfd724430d6040b6ffd47b4ef407eb1d8f8bb"
+    }
+   }
+  },
+  "live-compliance": {
+   "files": {
+    "value": [
+     ".github/dependabot.yml",
+     "SECURITY.md"
+    ]
+   },
+   "rules": {
+    "value": {
+     "required_checks": [
+      "test"
+     ],
+     "types": [
+      "deletion",
+      "non_fast_forward",
+      "pull_request",
+      "required_status_checks"
+     ]
+    }
+   },
+   "tests": {
+    "value": {
+     "conclusion": "success",
+     "created_at": "2026-12-30T10:31:14Z",
+     "head_sha": "f025a748c5d4d7b2c76ff3e3035c83a2f74d8649"
+    }
+   }
+  },
+  "mcp-permission-auditor": {
+   "files": {
+    "value": [
+     ".github/dependabot.yml",
+     "SECURITY.md"
+    ]
+   },
+   "rules": {
+    "value": {
+     "required_checks": [
+      "test (ubuntu-latest)",
+      "test (windows-latest)"
+     ],
+     "types": [
+      "deletion",
+      "non_fast_forward",
+      "pull_request",
+      "required_status_checks"
+     ]
+    }
+   },
+   "tests": {
+    "value": {
+     "conclusion": "success",
+     "created_at": "2026-12-30T10:32:05Z",
+     "head_sha": "a9253226645420a36a99b1a1964b16284312ecac"
+    }
+   }
+  },
+  "read-only-agent": {
+   "files": {
+    "value": [
+     ".github/dependabot.yml",
+     "SECURITY.md"
+    ]
+   },
+   "rules": {
+    "value": {
+     "required_checks": [
+      "test (ubuntu-latest)",
+      "test (windows-latest)"
+     ],
+     "types": [
+      "deletion",
+      "non_fast_forward",
+      "pull_request",
+      "required_status_checks"
+     ]
+    }
+   },
+   "tests": {
+    "value": {
+     "conclusion": "success",
+     "created_at": "2026-12-30T10:32:26Z",
+     "head_sha": "381a44a9e9956a7a9bfa43e0b1ed803b67ff3197"
+    }
+   }
+  }
+ },
+ "server": {
+  "certificate_end": {
+   "value": "2027-02-18T13:58:54+00:00"
+  },
+  "engine_age": {
+   "value": 25
+  },
+  "last_event_age": {
+   "value": 0
+  },
+  "masking": {
+   "value": {
+    "events": 200,
+    "oldest_event": "2026-12-02T12:55:02Z",
+    "retention_days": 30,
+    "unmasked": 0
+   }
+  },
+  "old_tls_accepted": {
+   "value": false
+  },
+  "open_ports": {
+   "value": []
+  },
+  "reachable": {
+   "value": true
+  },
+  "ssh_methods": {
+   "value": [
+    "publickey"
+   ]
+  }
+ }
+}
